@@ -5,7 +5,8 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:BerzeroTxat"
         mc:Ignorable="d"
-        Title="Txata" Height="450" Width="800">
+        Title="Txata" Height="450" Width="800"
+        Closing="Window_Closing">
     <Grid Margin="30,20,30,20">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto" />
@@ -16,12 +17,12 @@
         <!-- Goiko botoiak -->
         <StackPanel Grid.Row="0" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,25">
             <Button x:Name="btnConectar"
-                    Content="Conectar al servidor"
+                    Content="Zerbitzaria keektatu"
                     Width="175"
                     Height="52"
                     Margin="0,0,35,0"
                     FontSize="13"
-                    IsEnabled="False"
+                    IsEnabled="True"
                     Background="#FFF8F8F8"
                     BorderBrush="#FFE5E5E5" Click="btnConectar_Click" />
 
@@ -31,6 +32,7 @@
                     Height="52"
                     FontSize="13"
                     Background="#FFF8F8F8"
+                    IsEnabled="False"
                     BorderBrush="#FFD0D0D0" Click="btnDesconectar_Click" />
         </StackPanel>
 
@@ -47,12 +49,12 @@
                      Width="95"
                      Height="24"
                      FontSize="13"
-                     IsEnabled="False"
+                     IsEnabled="True"
                      VerticalContentAlignment="Center"
                      Padding="4,0"
                      Margin="0,0,35,0"
                      Background="#FFF0F0F0"
-                     BorderBrush="#FFE0E0E0" />
+                     BorderBrush="#FFE0E0E0"  />
 
             <Label x:Name="lblNombre"
                    Content="Nombre"
@@ -60,12 +62,12 @@
                    Foreground="#FF8E8E8E"
                    VerticalAlignment="Center"
                    Margin="0,0,10,0" />
-            <TextBox x:Name="txtNombre"
+            <TextBox x:Name="txtIzena"
                      Text="Itziar"
                      Width="135"
                      Height="24"
                      FontSize="13"
-                     IsEnabled="False"
+                     IsEnabled="True"
                      VerticalContentAlignment="Center"
                      Padding="4,0"
                      Background="#FFF0F0F0"
@@ -120,7 +122,9 @@
                         HorizontalAlignment="Center"
                         FontSize="13"
                         Background="#FFF8F8F8"
-                        BorderBrush="#FFD0D0D0" />
+                        BorderBrush="#FFD0D0D0"
+                        IsEnabled="False"
+                        Click="btnEnviar_Click" />
             </Grid>
         </GroupBox>
     </Grid>

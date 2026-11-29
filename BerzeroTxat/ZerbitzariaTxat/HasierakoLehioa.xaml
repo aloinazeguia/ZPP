@@ -5,7 +5,8 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:ZerbitzariaTxat"
         mc:Ignorable="d"
-        Title="HasierakoLehioa" Height="450" Width="800">
+        Title="HasierakoLehioa" Height="450" Width="800"
+        Closing="Window_Closing">
     <Grid Margin="25">
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="2*" />
@@ -36,11 +37,12 @@
                     FontSize="14"
                     Background="#FFF8F8F8"
                     BorderBrush="#FF0078D7"
+                    
                     BorderThickness="1" Click="btnParar_Click" />
         </StackPanel>
 
         <!-- Beheko ezkerreko mezuen kutxa -->
-        <TextBox x:Name="txtChat"
+        <TextBox x:Name="txtTxata"
                  Grid.Row="1"
                  Grid.Column="0"
                  Margin="0,10,20,0"

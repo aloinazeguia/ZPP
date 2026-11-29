@@ -7,15 +7,18 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Net;
 using System.IO;
+using System.Windows;
 
 namespace BerzeroTxat
 {
     public class Bezeroa
     {
+        public string BezeroIzena { get; set; }
         private const string ServerIp = "127.0.0.1";
         private const int Port = 2000;
+
          
-        public void Main()
+        public void ZerbitzariraKonektatu()
         {
             
            try
@@ -25,15 +28,13 @@ namespace BerzeroTxat
 
                 NetworkStream stream = bezero.GetStream();
                 StreamReader reader= new StreamReader(stream);
-                 StreamWriter writer= new StreamWriter(stream) { AutoFlush = true};
+                StreamWriter writer= new StreamWriter(stream) { AutoFlush = true};
 
-                Console.WriteLine($"Txatera konektatuta");
-                while (true)
-                {
-                  
-                }
+                Console.WriteLine($"Txatera konektatuta: {BezeroIzena}");
+                MessageBox.Show("Zerbitzariarekin konektatuta");
 
-           }
+
+            }
            catch { }
            finally { }
          }
